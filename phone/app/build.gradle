@@ -1,0 +1,27 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+
+android {
+    namespace 'cn.iot.acoustic'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.iot.acoustic'
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName '1.2'
+        testInstrumentationRunner 'cn.iot.acoustic.AudioCheck'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures {
+        compose true
+    }
+}
+dependencies {
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.compose.material3:material3:1.3.2'
+}

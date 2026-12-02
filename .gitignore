@@ -1,0 +1,15 @@
+/sessions/
+/.local/
+/.venv/
+/大作业.pdf
+/安装包/*.apk
+**/__pycache__/
+phone/.idea/
+phone/.gradle/
+phone/.kotlin/
+phone/build/
+phone/app/build/
+phone/local.properties
+*.iml
+*.jks
+*.keystore
